@@ -231,39 +231,6 @@ body{background-image:url('fotos/fondo-floral-v17.jpg');background-size:auto 100
 .dress-tip svg{width:42px;height:42px;color:#997539}.dress-tip h3{font:600 24px/1.2 'Cormorant Garamond',serif;color:#895d22;margin:10px 0}.dress-tip p{font:normal 19px/1.4 'Cormorant Garamond',serif;margin:0}
 .dress-scroll-hint{margin-top:8px}
 @media(min-width:1100px){.dress-scroll-hint{display:none}}
-
-/* V29: composición vertical para teléfonos; escritorio intacto. */
-@media (max-width: 899px) and (orientation: portrait) {
- .landing { --photo-height: clamp(230px, 39svh, 430px); min-height:100svh; padding:calc(var(--photo-height) - 20px) 18px 24px; gap:10px; justify-content:flex-start; background-color:#f6f1e8; background-image:linear-gradient(to bottom, transparent 0, transparent calc(var(--photo-height) - 65px), #f6f1e8 var(--photo-height)),url('fotos/portada.jpg'); background-size:100% 100%,100% var(--photo-height); background-position:center,center top; }
- .landing .hero-title {font-size:clamp(48px,12vw,76px);margin:0;line-height:1.1;}
- .landing .eyebrow {font-size:9px;letter-spacing:.22em;}
- .landing .envelope-scene {width:min(78vw,340px);height:auto;aspect-ratio:1.45;margin:0;}
- .landing .envelope {height:auto;aspect-ratio:1.9;}
- .landing .letter {height:88%;bottom:5%;}
- .landing .wax {top:43%;width:46px;height:46px;}
- .landing .envelope-scene.open .letter {transform:translateY(-65%);}
- .landing .primary {min-height:48px;margin:0;}
- .landing .hint {margin:0;text-align:center;}
- .landing .orchid-top-left,.landing::after {width:85px;height:105px;}
- .content {width:100%;padding:10px 12px 65px;}
- .content .section:not(:first-child),.content .footer {padding:38px 14px;margin:16px 0;}
- .content .section h2 {font-size:clamp(34px,9vw,48px);}
- .content .section .lead {font-size:21px;line-height:1.45;}
- .content .details-grid,.content .godparents {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
- .content .detail,.content .godparent {padding:16px 8px;min-height:110px;}
- .content .godparent strong {font-size:22px;}
- .content .godparent span {font-size:11px;overflow-wrap:anywhere;}
- .content .gallery .gallery-photo {height:clamp(210px,64vw,320px);max-width:90%;}
- .content .resort-link {max-width:100%;white-space:normal;overflow-wrap:anywhere;}
- .dress-layout {min-width:0;width:100%;}
- .dress-groups,.dress-tips {grid-template-columns:1fr;gap:12px;}
- .dress-code .dress-palette {flex-wrap:wrap;gap:14px 6px;}
- .dress-code .dress-tone {flex:0 0 68px;font-size:11px;}
- .dress-code .dress-swatch {width:46px;height:46px;}
- .dress-tip {padding:12px 6px;}
- .dress-tip+.dress-tip {border-left:0;border-top:1px solid #b69150;}
- .dress-scroll-hint {display:none;}
-}
 </style>
 </head>
 <body>
@@ -277,7 +244,7 @@ body{background-image:url('fotos/fondo-floral-v17.jpg');background-size:auto 100
 <section class="section dress-code" aria-labelledby="dress-title"><h2 id="dress-title">Código de vestimenta</h2><p class="lead">Te invitamos a elegir tu atuendo siguiendo nuestra paleta de colores.</p><div class="dress-scroll" tabindex="0" role="region" aria-label="Paleta de colores y recomendaciones"><div class="dress-layout"><div class="dress-groups"><div class="dress-group"><h3 class="dress-heading">Colores ideales</h3><div class="dress-palette"><div class="dress-tone"><span class="dress-swatch" style="--tone:#103828" aria-hidden="true"></span><span>Verde bosque</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#154b39" aria-hidden="true"></span><span>Esmeralda</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#50171d" aria-hidden="true"></span><span>Vino</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#192740" aria-hidden="true"></span><span>Azul noche</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#573727" aria-hidden="true"></span><span>Chocolate</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#a34b31" aria-hidden="true"></span><span>Terracota</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#50283e" aria-hidden="true"></span><span>Berenjena</span></div></div></div><div class="dress-group"><h3 class="dress-heading reserved">Colores reservados para los novios</h3><div class="dress-palette"><div class="dress-tone"><span class="dress-swatch" style="--tone:#ffffff" aria-hidden="true"></span><span>Blanco</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#f0e5c9" aria-hidden="true"></span><span>Marfil</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#e6dcd2" aria-hidden="true"></span><span>Perla</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#c5ac8c" aria-hidden="true"></span><span>Champagne</span></div><div class="dress-tone"><span class="dress-swatch" style="--tone:#e5d5bf" aria-hidden="true"></span><span>Beige muy claro</span></div></div></div></div><div class="dress-tips"><article class="dress-tip"><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21 12 8l5 6 5-5 10 12M8 13l4 4 3-3"/></svg><h3>Consideraciones especiales</h3><p>Las noches en Sierra Lago pueden ser frescas, te recomendamos llevar un abrigo elegante o chal.</p></article><article class="dress-tip"><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="m8 24 16-16"/></svg><h3>Evitar</h3><p>Neones y estampados demasiado llamativos.</p></article><article class="dress-tip"><svg viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3 7 14h5L4 23h10v6h4v-6h10l-8-9h5Z"/></svg><h3>Tips extra</h3><p>Opta por telas nobles y tonos profundos para lograr una estética armoniosa con el entorno del bosque y el lago.</p></article></div></div></div><p class="note dress-scroll-hint">Desliza horizontalmente para ver todos los colores y recomendaciones.</p><p class="note">Agradecemos que reserves estos últimos tonos exclusivamente para los novios.</p></section>
 <section class="section"><div class="eyebrow">Cada día más cerca</div><h2>Cuenta regresiva</h2><div class="countdown" id="countdown"><div><b id="days">--</b><small>Días</small></div><div><b id="hours">--</b><small>Horas</small></div><div><b id="minutes">--</b><small>Minutos</small></div><div><b id="seconds">--</b><small>Segundos</small></div></div><p class="note">Cuenta regresiva al 30 de octubre de 2027, 3:00 p. m., hora de Jalisco.</p></section>
 <section class="section"><div class="eyebrow">Nos encantará verte</div><h2>Confirma tu asistencia</h2><p class="lead">Tu presencia hará todavía más especial este día.</p><a class="resort-link" href="https://wa.me/524491089259?text=%C2%A1Hola%21%20Me%20gustar%C3%ADa%20confirmar%20mi%20asistencia%20a%20la%20boda%20de%20Diana%20y%20Miguel%2C%20el%2030%20de%20octubre%20de%202027.%0A%0ANombre%3A%0A%0AN%C3%BAmero%20de%20asistentes%3A%0A%0A%C2%A1Muchas%20gracias%21" target="_blank" rel="noopener noreferrer">Confirmar asistencia por WhatsApp</a><p class="note">Completa tus datos y envía tu confirmación.</p></section>
-<div class="footer"><h2 class="script">Diana &amp; Miguel</h2><p class="eyebrow">Gracias por formar parte de nuestra historia</p></div>
+<div class="footer"><h2 class="script">Diana &amp; Miguel</h2><p class="eyebrow">Gracias por formar parte de nuestra historia</p><p class="note">PROTOTIPO · CONFIRMACIÓN EN PRUEBAS</p></div>
 </main>
 <button class="music-control" id="musicBtn" hidden aria-label="Activar música">♫ Música: apagada</button>
 <audio id="song" src="musica/perfect.mp3" loop preload="none"></audio><dialog id="lightbox"><img id="largePhoto" alt=""><button id="closePhoto">Cerrar</button></dialog><script>
